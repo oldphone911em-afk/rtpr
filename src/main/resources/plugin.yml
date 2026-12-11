@@ -1,0 +1,15 @@
+name: FakePlayers
+version: '${version}'
+main: me.fakeplayers.FakePlayersPlugin
+api-version: '26.3'
+depend: [packetevents]
+softdepend: [LuckPerms]
+commands:
+  fakeplayer:
+    description: Manage AFK fake players
+    aliases: [fp]
+    permission: fakeplayers.admin
+    usage: "/fp add|remove|movehere|tp|skin|list"
+permissions:
+  fakeplayers.admin:
+    default: op

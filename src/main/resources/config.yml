@@ -1,0 +1,8 @@
+# Lines above each fake player's head. {prefix} = LuckPerms prefix, {name} = name
+hologram:
+  - "{prefix}{name}"
+  - "&7[AFK]"
+# Text in the tab list
+tab-format: "{prefix}{name} &7[AFK]"
+# Ping bars shown in the tab list (milliseconds)
+ping: 40
